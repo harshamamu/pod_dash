@@ -3,8 +3,8 @@
 import pandas as pd
 import streamlit as st
 import numpy as np
-from utils.logging import debug_msg
-from utils.config import SessionKeys
+from pod_dash.utils.logging import debug_msg
+from pod_dash.utils.config import SessionKeys
 
 class UtilizationAnalyzer:
     """Contains methods for utilization and trend analysis."""
